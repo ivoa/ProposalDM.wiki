@@ -1,0 +1,17 @@
+# Proposal DM Workshop
+
+This is an online workshop with the aim of educating people who might want to contribute to the Proposal Data Model.
+
+The workshop is to be held on Zoom (details to follow) on 23 Feb 2023 09:00-11:00 UT
+
+## Agenda
+
+* Motivation behind the model, and current status.
+* Tutorial on tools used to create and test the model.
+* Brainstorming new ideas for the model.
+
+
+## Participants
+
+* Paul Harrison [@pahjbo](https://github.com/pahjbo)
+
