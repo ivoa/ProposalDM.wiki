@@ -2,7 +2,7 @@
 
 This is an online workshop with the aim of educating people who might want to contribute to the Proposal Data Model.
 
-The workshop is to be held on Zoom (details to follow) on 23 Feb 2022 09:00-11:00 UT
+The workshop is to be held on Zoom (details to follow) on 23 Feb 2022 09:00-11:00 UTC
 
 ## Agenda
 
