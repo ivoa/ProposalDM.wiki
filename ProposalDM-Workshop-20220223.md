@@ -19,3 +19,5 @@ The workshop is to be held on Zoom (details to follow) on 23 Feb 2022 09:00-11:0
 * Simona Righini (https://github.com/SimonaRighini)
 * Alessandra Zanichelli [@alle-ira](https://github.com/alle-ira)
 * Marjolein Verkouter [@haavee](https://github.com/haavee)
+* Rosita Paladino
+* John Davies
