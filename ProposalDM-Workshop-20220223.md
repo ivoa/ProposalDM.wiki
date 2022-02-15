@@ -21,3 +21,4 @@ The workshop is to be held on Zoom (details to follow) on 23 Feb 2022 09:00-11:0
 * Marjolein Verkouter [@haavee](https://github.com/haavee)
 * Rosita Paladino
 * John Davies
+* Bob Eldering [@bobeldering](https://github.com/bobeldering)
