@@ -2,6 +2,7 @@ The minimum requirement for working with the model code is that Java JDK 11 is i
 
 To work with the standards document, then it is necessary to have the [ivoatex dependencies](https://github.com/ivoa-std/ivoatex) installed (latex being the main one).
 
+The main strategy is to write unit test for as many use cases of the model as possible to ensure that it will work as widely as possible.
 
 ## Continuous integration
 
@@ -10,3 +11,4 @@ The project is using GitHub's continuous integration capabilities to regenerate 
 ## Detailed topics
 * [[Installing the Eclipse VODSL editor]]
 * [[Using Gradle to build from the command line]]
+* [[Writing unit tests for the model]]
