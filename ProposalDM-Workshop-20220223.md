@@ -39,3 +39,4 @@ The workshop is to be held on Zoom (details to follow) on 23 Feb 2022 09:00-11:0
 * Bob Eldering [@bobeldering](https://github.com/bobeldering)
 * Nick Wrigley
 * Jan David Mol [@jjdmol](https://github.com/jjdmol)
+* Klaas Kliffen [@KlaasYK](https://github.com/KlaasYK)
