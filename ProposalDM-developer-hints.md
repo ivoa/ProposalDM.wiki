@@ -5,7 +5,7 @@ To work with the standards document, then it is necessary to have the [ivoatex d
 
 ## Continuous integration
 
-The project is using GitHub's continuous integration capabilities to regenerate the [documentation](../../releases/download/auto-pdf-preview/ProposalDM-draft.pdf) and run the [tests](../../actions/workflows/test.yml) when anything is checked-in to the project.
+The project is using GitHub's continuous integration capabilities to regenerate the [documentation](../releases/download/auto-pdf-preview/ProposalDM-draft.pdf) and run the [tests](../actions/workflows/test.yml) when anything is checked-in to the project.
 
 ## Detailed topics
 * [[Installing the Eclipse VODSL editor]]
