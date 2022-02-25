@@ -10,5 +10,6 @@ The project is using GitHub's continuous integration capabilities to regenerate 
 
 ## Detailed topics
 * [[Installing the Eclipse VODSL editor]]
+* [[Using the Eclipse VODSL Plugin Features]]
 * [[Using Gradle to build from the command line]]
 * [[Writing unit tests for the model]]
